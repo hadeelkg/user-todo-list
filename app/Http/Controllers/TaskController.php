@@ -12,11 +12,11 @@ class TaskController extends Controller
     /**
      * Display a listing of the resource.
      */
-    // public function index()
-    // {
-    //     $tasks = Task::with('user')->get(); 
-    //     return response()->json($tasks);
-    // }
+    public function index()
+    {
+        $tasks = Task::with('user')->get(); 
+        return response()->json($tasks);
+    }
 
     /**
      * Get all tasks for a specific user
